@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdalrahaman Omar | AI Engineer</title>
+  <meta name="description" content="Premium futuristic AI Engineer portfolio for Abdalrahaman Omar.">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <script>
+    (function () {
+      try {
+        var k = "portfolio-theme";
+        var s = localStorage.getItem(k);
+        var t = (s === "light" || s === "dark")
+          ? s
+          : (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "dark");
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-ring"></div>
+    <p>Booting AI Interface...</p>
+  </div>
+
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+  <div class="bg-grid"></div>
+  <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#home" class="logo">ABDALRAHAMAN<span>.AI</span></a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#github">GitHub</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">
+          <span class="theme-dot"></span> Theme
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero" id="home">
+    <div class="container hero-content">
+      <p class="eyebrow reveal">PREMIUM AI ENGINEER PORTFOLIO</p>
+      <h1 class="reveal">Building intelligent products<br>with futuristic experiences.</h1>
+      <p class="hero-typing reveal">
+        <span id="typedText"></span><span class="cursor">|</span>
+      </p>
+      <div class="hero-actions reveal">
+        <a class="btn btn-primary" href="#projects">Explore Projects</a>
+        <a class="btn btn-secondary" href="https://github.com/abdalrahamanomar83" target="_blank" rel="noreferrer">GitHub Profile</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="about section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Me</h2>
+        <div class="glass-panel reveal">
+          <p>
+            I am an AI engineer focused on production-grade machine learning systems, computer vision,
+            and end-to-end intelligent product development. I build high-performance pipelines, polished user
+            experiences, and reliable deployment workflows to deliver measurable impact.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="skills section" id="skills">
+      <div class="container">
+        <h2 class="section-title reveal">Skills</h2>
+
+        <svg class="skills-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <symbol id="skill-icon-shield" viewBox="0 0 24 24" fill="none">
+              <path d="M12 2L4 6v6c0 5 3.5 9.5 8 11 4.5-1.5 8-6 8-11V6l-8-4Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+              <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </symbol>
+          </defs>
+        </svg>
+
+        <div class="skills-tabs reveal" role="tablist" aria-label="Filter skills">
+          <button type="button" class="skills-tab is-active" data-skills-filter="all" role="tab" aria-selected="true">All Skills</button>
+          <button type="button" class="skills-tab" data-skills-filter="technical" role="tab" aria-selected="false">Technical Skills</button>
+          <button type="button" class="skills-tab" data-skills-filter="soft" role="tab" aria-selected="false">Soft Skills</button>
+        </div>
+
+        <div class="skills-panels" data-skills-filter="all">
+          <div class="skills-panel skills-panel--technical" data-skills-panel="technical">
+            <h3 class="skills-category-label reveal">Technical Skills</h3>
+            <div class="skills-cards-grid">
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Machine Learning</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Deep Learning</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Computer Vision</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">OpenCV</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">TensorFlow / Keras</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">PyTorch</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">YOLO / Object Detection</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">NLP &amp; LLM APIs</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Flask / REST APIs</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Python</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">NumPy, Pandas &amp; Visualization</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Git &amp; GitHub</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">HTML, CSS &amp; JavaScript</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">OCR / TrOCR &amp; Gradio</h4></article>
+            </div>
+          </div>
+          <div class="skills-panel skills-panel--soft" data-skills-panel="soft">
+            <h3 class="skills-category-label reveal">Soft Skills</h3>
+            <div class="skills-cards-grid">
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Communication</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Presentation</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Problem Solving</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Teaching &amp; Mentoring</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Teamwork</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Leadership</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Time Management</h4></article>
+              <article class="skill-card reveal"><span class="skill-card-icon-wrap" aria-hidden="true"><svg class="skill-card-icon" width="28" height="28"><use href="#skill-icon-shield"/></svg></span><h4 class="skill-card-title">Critical Thinking</h4></article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <h2 class="section-title reveal">Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card reveal" data-project="growguard" data-slide-index="0">
+            <div class="project-slider">
+              <button class="slide-btn prev" aria-label="Previous image">&#10094;</button>
+              <img class="slide-image" src="projects/grow-guard/1.png" alt="Grow Guard screenshot">
+              <button class="slide-btn next" aria-label="Next image">&#10095;</button>
+              <div class="project-preview-overlay" aria-hidden="true">
+                <button type="button" class="project-preview-btn" aria-label="View project images fullscreen">
+                  <svg class="project-preview-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                  <span>View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Grow Guard</h3>
+              <p>Smart plant monitoring platform using AI-based disease detection and growth analytics.</p>
+              <div class="badges">
+                <span>Python</span><span>YOLO Object Detection</span><span>OpenCV</span><span>Flask</span>
+              </div>
+              <a class="btn btn-primary" href="https://github.com/abdalrahamanomar83/Grow-guard" target="_blank" rel="noreferrer">View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-project="htr" data-slide-index="0">
+            <div class="project-slider">
+              <button class="slide-btn prev" aria-label="Previous image">&#10094;</button>
+              <img class="slide-image" src="projects/trocr/1.png" alt="Handwritten Text Recognition screenshot">
+              <button class="slide-btn next" aria-label="Next image">&#10095;</button>
+              <div class="project-preview-overlay" aria-hidden="true">
+                <button type="button" class="project-preview-btn" aria-label="View project images fullscreen">
+                  <svg class="project-preview-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                  <span>View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Handwritten Text Recognition</h3>
+              <p>Transformer-based OCR system (TrOCR) that extracts and converts handwritten documents into machine-readable text.</p>
+              <div class="badges">
+                <span>PyTorch</span><span>Optical Character Recognition (OCR)</span><span>Deep Learning (Transformers)</span><span>Computer Vision</span>
+              </div>
+              <a class="btn btn-primary" href="https://github.com/abdalrahamanomar83/Handwritten_Text_Detection_Model_Using_TrOCR" target="_blank" rel="noreferrer">View on GitHub</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal" data-project="dogcat" data-slide-index="0">
+            <div class="project-slider">
+              <button class="slide-btn prev" aria-label="Previous image">&#10094;</button>
+              <img class="slide-image" src="projects/dog-cat/1.png" alt="Dog vs Cat Classification screenshot">
+              <button class="slide-btn next" aria-label="Next image">&#10095;</button>
+              <div class="project-preview-overlay" aria-hidden="true">
+                <button type="button" class="project-preview-btn" aria-label="View project images fullscreen">
+                  <svg class="project-preview-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7-11-7-11-7Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                  </svg>
+                  <span>View</span>
+                </button>
+              </div>
+            </div>
+            <div class="project-content">
+              <h3>Dog vs Cat Classification</h3>
+              <p>Deep learning image classifier with robust augmentation and high-accuracy inference API.</p>
+              <div class="badges">
+                <span>Keras</span><span>CNN</span><span>TensorFlow</span><span>REST API</span>
+              </div>
+              <a class="btn btn-primary" href="https://github.com/abdalrahamanomar83/dog-cat-classification-with-TensorFlow" target="_blank" rel="noreferrer">View on GitHub</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="github section" id="github">
+      <div class="container">
+        <h2 class="section-title reveal">GitHub Intelligence</h2>
+        <div class="github-panel glass-panel reveal">
+          <div class="github-header">
+            <img id="githubAvatar" src="" alt="GitHub avatar">
+            <div>
+              <h3 id="githubName">Loading profile...</h3>
+              <p id="githubBio">Fetching data from GitHub API</p>
+            </div>
+          </div>
+          <div class="github-stats" id="githubStats"></div>
+          <div class="repo-list" id="repoList"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="section" id="contact">
+    <div class="container footer-content reveal">
+      <h2 class="section-title">Let's Build Something Smart</h2>
+      <p>Open to AI engineering roles, freelance projects, and collaboration opportunities.</p>
+      <a class="btn btn-secondary" href="https://wa.me/201155539915" target="_blank" rel="noopener noreferrer">Contact Me</a>
+    </div>
+  </footer>
+
+  <div class="project-modal" id="projectModal" aria-hidden="true">
+    <div class="project-modal__backdrop" id="projectModalBackdrop" tabindex="-1"></div>
+    <div class="project-modal__dialog" role="dialog" aria-modal="true" aria-label="Project image gallery">
+      <button type="button" class="project-modal__close" id="projectModalClose" aria-label="Close gallery">&times;</button>
+      <button type="button" class="project-modal__nav project-modal__nav--prev" id="projectModalPrev" aria-label="Previous image">&#10094;</button>
+      <button type="button" class="project-modal__nav project-modal__nav--next" id="projectModalNext" aria-label="Next image">&#10095;</button>
+      <div class="project-modal__stage" id="projectModalStage">
+        <img class="project-modal__img" id="projectModalImg" src="" alt="">
+      </div>
+      <p class="project-modal__counter" id="projectModalCounter" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
